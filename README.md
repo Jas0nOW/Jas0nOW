@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Jannis S. // Jas0nOW</h1>
-  <p><strong>Founder & CEO at <a href="https://github.com/WandaSystems">WandaSystems</a></strong></p>
-  <p>Building autonomous AI infrastructure — memory, voice, orchestration — for systems that work in the real world.</p>
+  <p><strong>Founder & CEO at <a href="https://github.com/WandaSystems">Gridwell</a></strong></p>
+  <p>Building autonomous Bot infrastructure — orchestration — for systems that work in the real world.</p>
 </div>
 
 <p align="center">
@@ -25,23 +25,22 @@
 <img src="https://img.shields.io/badge/WANDA-Autonomous_AI_Operating_Partner-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="WANDA" />
 </a>
 <br/>
-<sub>Modular AI system — orchestration, voice, memory</sub>
+<sub>Modular Bot system — orchestration</sub>
 </td>
 <td align="center">
 <a href="https://github.com/WandaSystems/Memory_OS">
 <img src="https://img.shields.io/badge/mnemos-Self--evolving_AI_Memory-111827?style=for-the-badge&logo=github&logoColor=white" alt="mnemos" />
 </a>
 <br/>
-<sub>495 tests · 15 MCP tools · zero dependencies</sub>
+<sub>495 tests · 1 MCP tool · zero dependencies</sub>
 </td>
 </tr>
 </table>
 
 ## Core Direction
 
-- Autonomous AI systems that operate, not just assist
-- Long-horizon memory and knowledge infrastructure (mnemos)
-- Voice-first interaction and realtime feedback loops
+- Autonomous Bot systems that operate, not just assist
+- Long-horizon memory and knowledge infrastructure
 - Operational tooling built for durability, not demos
 
 ## Engineering Style
