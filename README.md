@@ -8,6 +8,7 @@ Based in Germany. Founder of Gridwell.
 ### [DarkAgent](https://darkagent.eu)
 My main project: a bot for DarkOrbit with its own ControlCenter, several accounts side by side,
 and DarkPlayer, a native game client written in Rust. Source is private.
+[See what it does](https://github.com/Jas0nOW/darkagent-showcase).
 
 `Java` `Rust` `TypeScript`
 
