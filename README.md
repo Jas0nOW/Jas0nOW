@@ -10,7 +10,7 @@ My main project: a bot for DarkOrbit with its own ControlCenter, several account
 and DarkPlayer, a native game client written in Rust. Source is private.
 [See what it does](https://github.com/Jas0nOW/darkagent-showcase).
 
-`Java` `Rust` `TypeScript`
+`Java` `Rust` `Python`
 
 ### [Tilework](https://github.com/Jas0nOW/Tilework)
 Automatic window tiling for Windows 10 and 11, inspired by the COSMIC desktop.
